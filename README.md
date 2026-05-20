@@ -157,7 +157,7 @@ I enjoy simplifying technical concepts and helping others learn.
     <img src="https://img.shields.io/badge/TryHackMe-Profile-red?style=for-the-badge&logo=tryhackme" />
   </a>
 
-  <a href="[https://linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/youseff-mohamed-kamal-37a75a37b/)">
+  <a href="https://www.linkedin.com/in/youseff-mohamed-kamal-37a75a37b">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
   </a>
 
