@@ -1,8 +1,8 @@
 # 👨‍💻 Youseff Mohamed Kamal
 
 <h1 align="center">Youseff Mohamed Kamal</h1>
-<h3 align="center">Aspiring Penetration Tester 👨‍💻</h3>
-<h3 align="center">Aspiring Penetration Tester | Network Security Enthusiast | Linux Learner</h3>
+<h3 align="center"> Penetration Tester 👨‍💻</h3>
+<h3 align="center">Penetration Tester | Network Security Specialist (CCNP Security) | Manual Exploitation & Protocol Analysis | Volunteer Linux/CCNA Instructor</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Cybersecurity-Pentesting-red?style=for-the-badge" />
@@ -13,8 +13,6 @@
 ---
 
 ## 🚀 About Me
-
-I’m an aspiring penetration tester passionate about offensive security, networking, Linux administration, and ethical hacking.
 
 I prefer learning through:
 - Hands-on labs
